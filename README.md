@@ -55,5 +55,7 @@ You should see the client discover all 3 tools and call each one.
   the mocked `get_fun_fact` data.
 - Look at `mcp.server.fastmcp` docs for adding **prompts**, not just tools.
 
-<!-- cd mcp_demo -->
-<!-- MCP_TRANSPORT=http ./venv/bin/python server.py -->
+
+How to run the app:::::
+cd mcp_demo
+MCP_TRANSPORT=http ./venv/bin/python server.py
